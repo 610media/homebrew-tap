@@ -1,8 +1,8 @@
 cask "cuepacer-overlay" do
-  version "0.2.0"
-  sha256 "6754db3fccc772ca9b10a9194dd399cbb064bcddeb2b1ec7486c3150e836130f"
+  version "0.3.0"
+  sha256 "796c644b32c3c8fe2dab7077328aeeef1258e96fcb7ac783f2413777fa933174"
 
-  url "https://github.com/610media/cuepacer-releases/releases/download/v0.2.0/CuePacer-Overlay_0.2.0_universal.dmg",
+  url "https://github.com/610media/cuepacer-releases/releases/download/v0.3.0/CuePacer-Overlay_0.3.0_universal.dmg",
       verified: "github.com/610media/cuepacer-releases/"
   name "CuePacer Overlay"
   desc "Transparent, always-on-top CuePacer stage timer for presentations"
